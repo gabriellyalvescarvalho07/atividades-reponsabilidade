@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog de Filmes Interativo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background: #f8f8f8;
+    }
+
+    header {
+      background: #1e1e2f;
+      color: white;
+      padding: 1rem;
+    }
+
+    header nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    header nav a:hover {
+      color: #d2d7ff;
+    }
+
+    /* Botão toggle sidebar no mobile */
+    .toggle-sidebar {
+      display: none;
+      background: #ccd8ff;
+      color: #1e1e2f;
+      padding: 0.4rem 0.6rem;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 1.5rem;
+      padding: 1.5rem;
+      flex: 1;
+    }
+
+    article {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    article:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    article h2 {
+      margin-bottom: 0.5rem;
+      color: #1e1e2f;
+    }
+
+    article p {
+      color: #444;
+      line-height: 1.5;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Vídeo responsivo */
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 */
+      height: 0;
+      overflow: hidden;
+      max-width: 100%;
+      background: #000;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    aside {
+      background: #ddd;
+      padding: 1rem;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    aside h2 {
+      margin-bottom: 0.5rem;
+      color: #1e1e2f;
+    }
+
+    aside ul {
+      list-style: none;
+    }
+
+    aside ul li {
+      padding: 0.3rem 0;
+    }
+
+    footer {
+      background: #1e1e2f;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      .toggle-sidebar {
+        display: inline-block;
+        margin-left: 1rem;
+      }
+
+      aside {
+        display: none;
+      }
+
+      aside.active {
+        display: block;
+        margin-top: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+        <p></p>
+      <div style="display:flex; align-items:center; gap:1rem;">
+        <h1>Blog de Filmes</h1>
+        <button class="toggle-sidebar">☰ Sidebar</button>
+      </div>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Lançamentos</a></li>
+        <li><a href="#">Críticas</a></li>
+        <li><a href="#">Onde Assistir</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <article>
+        <p>Neste blog você escontrará muitas variedades de críticas, trailers, resenhas sobre filmes diversos. Desde de filmes infantis como Toy Story á filmes tenebrosos como Centopeia Humana.</p>
+        <p></p>
+        <h2>Superman: Olhe para cima</h2>
+        <p>Superman embarca em uma jornada para reconciliar sua herança kryptoniana com sua criação humana.</p>
+        <!-- Vídeo do YouTube (exemplo trailer Superman) -->
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/watch?v=JeQnlT0DaG8" 
+            title="Trailer Superman"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </article>
+      
+      <article>
+        <h2>Quarteto Fantástico: Os primeiros passos</h2>
+        <p>Um grupo de astronautas passa por uma tempestade cósmica durante seu voo experimental. Ao retornar à Terra, os tripulantes descobrem que possuem novas e bizarras habilidades.</p>
+        <!-- Vídeo do YouTube (exemplo trailer Quarteto Fantástico) -->
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/watch?v=KGa3BUvBnDg" 
+            title="Trailer Quarteto Fantástico"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </article>
+
+      <article>
+        <h2>Thunderbolts: Os novos vingadores</h2>
+        <p>Presos em uma armadilha mortal, uma equipe nada convencional de anti-heróis embarca em uma missão perigosa que os força a confrontar os cantos mais sombrios de suas vidas.</p>
+        <!-- Vídeo do YouTube (exemplo trailer Thunderbolts) -->
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/watch?v=K1vsrRTgW44" 
+            title="Trailer Thunderbolts"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      </article>
+    </section>
+
+    <aside id="sidebar">
+      <h2>Top 5 de 2025 até agora:</h2>
+      <ul>
+        <li>1. Superman</li>
+        <li>2. Quarteto Fantástico</li>
+        <li>3. Thunder Bolts</li>
+        <li>4. Jurassic Word</li>
+        <li>5. Minecraft</li>
+      </ul>
+      <h2>Onde Assistir</h2>
+      <ul>
+        <li>Netflix</li>
+        <li>HBO Max</li>
+        <li>Prime Video</li>
+        <li>Pluto TV</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Blog de Filmes Interativo. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const toggleButton = document.querySelector('.toggle-sidebar');
+    const sidebar = document.getElementById('sidebar');
+
+    toggleButton.addEventListener('click', () => {
+      sidebar.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
+

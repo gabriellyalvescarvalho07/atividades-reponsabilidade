@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knotfest Brasil 2024</title>
+  <style>
+    :root {
+      font-size: 16px;
+      --bg-color: #111;
+      --primary: #e20f0f;
+      --text: #eee;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-color);
+      color: var(--text);
+      font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+      line-height: 1.5;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: #000;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 1rem;
+      text-transform: uppercase;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+    .hero img {
+      width: 100%;
+      border-radius: 8px;
+      filter: grayscale(30%);
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      color: var(--primary);
+    }
+    .hero p {
+      margin-bottom: 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 1rem;
+    }
+    .info {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .info h2 {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+    .info p {
+      margin-bottom: 0.75rem;
+    }
+    footer {
+      background: #000;
+      color: var(--text);
+      text-align: center;
+      padding: 1.5rem 1rem;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      nav ul {
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Knotfest Brasil</div>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#lineup">Line-up</a></li>
+        <li><a href="#tickets">Ingressos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Knotfest Brasil 2024</h1>
+      <p><strong>Data:</strong> 19 e 20 de Outubro, 2024</p>
+      <p><strong>Local:</strong> Allianz Parque, São Paulo – SP</p>
+      <p>Slipknot celebra seus 25 anos com um dos line-ups mais pesados já vistos!</p>
+      <a href="#tickets" class="btn">Comprar Ingressos</a>
+    </div>
+    <img src="img/slipknot_2024-removebg-preview.png" alt="Banner do Knotfest Brasil">
+  </section>
+
+  <section class="info" id="sobre">
+    <h2>Sobre o Evento</h2>
+    <p>O Knotfest é um festival criado por Slipknot e traz as maiores bandas do metal, hardcore e nu-metal em um espetáculo intenso e visceral .</p>
+    <p>Em 2022, sua primeira edição no Brasil ocorreu no Sambódromo do Anhembi, com bandas como Judas Priest, Bring Me The Horizon, Sepultura e muito mais.</p>
+  </section>
+
+  <section class="info" id="lineup">
+    <h2>Line-up 2025</h2>
+    <p>Slipknot | Mudvayne | Amon Amarth | Meshuggah | BABYMETAL | P.O.D. | Ratos de Porão | Black Pantera | Project46 | entre outras feras.</p>
+  </section>
+
+  <footer id="contato">
+    <p>Siga o festival nas redes sociais:</p>
+    <a href="#">Instagram</a> |
+    <i class="fa-brands fa-facebook"></i>
+    <a href="#">Facebook</a> |
+    <a href="#">X</a>
+    <p>Contato: contato@knotfestbrasil.com</p>
+  </footer>
+</body>
+</html>
